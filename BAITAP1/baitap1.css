@@ -1,0 +1,6 @@
+button {
+    border-top: 7px blue solid;
+    border-left: 5px green dotted;
+    border-bottom: 7px red inset ;
+    border-right: 5px purple ridge;
+}
