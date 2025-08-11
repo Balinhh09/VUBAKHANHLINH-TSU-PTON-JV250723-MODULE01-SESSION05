@@ -1,0 +1,47 @@
+.container {
+    position: relative;
+    font-family: sans-serif;
+}
+
+.container img {
+    border-radius: 10px;
+    display: flex;
+    width: 400px;
+    height: 600px;
+}
+
+.content {
+    position: absolute;
+    bottom: 50px;
+    left: 30px;
+    right: 40px;
+    color: white;
+}
+
+.title {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+}
+.text-of-tiltle {
+    margin-top: 15px;
+    margin-right: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+a {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 5px;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+    border: 1px;
+}
+
+span {
+    margin-left: 5px;
+    font-size: 20px;
+    line-height: 0.5;
+}

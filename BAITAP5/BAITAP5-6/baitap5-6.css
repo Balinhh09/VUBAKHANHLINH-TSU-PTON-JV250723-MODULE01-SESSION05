@@ -1,0 +1,12 @@
+div {
+    width:200px;
+    height:150px;
+    background-color: rgb(82, 82, 82);
+    color:white;
+    text-align: center;
+    line-height: 150px;
+    transition:0,5s;
+}
+div:hover {
+    border-radius: 70%;
+}

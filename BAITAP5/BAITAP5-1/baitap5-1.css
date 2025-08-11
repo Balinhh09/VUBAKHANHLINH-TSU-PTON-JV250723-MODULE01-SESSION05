@@ -1,0 +1,13 @@
+div {
+  height: 200px;
+  width: 25%;
+  background-color: rgb(166, 163, 163);
+  color: white;
+  font-family: sans-serif;
+  font-size: 50px;
+  text-align: center;
+  padding-top: 100px;
+}
+div:hover {
+  background-color: rgb(85, 58, 87);
+}

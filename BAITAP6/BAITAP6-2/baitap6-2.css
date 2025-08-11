@@ -1,0 +1,45 @@
+.container {
+    position: relative;
+}
+
+.container img {
+    border-radius: 10px;
+    display: block;
+    width: 500px;
+    height: 600px;
+}
+
+.automatic {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    border-radius: 15px;
+    background-color: red;
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+    padding: 15px;
+    width: 100px;
+    height: 15px
+}
+
+.caption {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: white;
+}
+
+.title {
+    margin: 0;
+    font-family: sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 0.5;
+}
+
+.subtitle {
+    font-family: sans-serif;
+    font-size: 17px;
+    color: rgb(165, 162, 162);
+}

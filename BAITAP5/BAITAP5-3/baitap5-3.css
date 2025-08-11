@@ -1,0 +1,15 @@
+div {
+    width: 25%;
+    height: 100px;
+    background-color: rgb(79, 66, 78);
+    color: white;
+    padding: 70px;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 300px;
+    margin-left: 300px;
+}
+
+div:hover {
+    transform: scale(2);
+}
